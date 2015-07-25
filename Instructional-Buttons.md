@@ -1,4 +1,3 @@
-# Instructional Buttons
 ![Instructional Buttons picture](https://fuwa.se/kav9vd.PNG)
 
 These are instructional buttons.
