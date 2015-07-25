@@ -1,4 +1,3 @@
-# UI Drawing
 NativeUI uses it's own coordinate system that differs from the default ScriptHookDotNet one. This way the UI always looks good on any resolution.
 
 NativeUI introduces UIResRectangle, UIResText and Sprite classes. They are as easy to use as their ScriptHookDotNet counterparts.
