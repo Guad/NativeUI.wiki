@@ -4,7 +4,7 @@
 NativeUI is a ScriptHookDotNet based library that helps you quickly and easily build Rockstar-like menus.
 
 ### Where do I begin?
-Take a look at our **Getting Started** page.
+Take a look at our **[Getting Started](https://github.com/Guad/NativeUI/wiki/Getting-Started)** page.
 
 ### Features
 * Support for simple buttons, checkboxes and lists.
