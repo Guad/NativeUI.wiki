@@ -1,5 +1,3 @@
-# Getting Started.
-
 ### Requirements
 * Grand Theft Auto V
 * [ScriptHookV](http://www.dev-c.com/gtav/scripthookv/)
