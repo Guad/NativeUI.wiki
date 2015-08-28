@@ -3,7 +3,7 @@ With NativeUI you can easily customize your menu. You can set a custom banner wi
 ### UIResRectangle as Banner
 First you create a rectangle with your desired colors and then you call the SetBannerType method.
 
-    var banner = new UiResRectangle();
+    var banner = new UIResRectangle();
     banner.Color = Color.FromArgb(255, 255, 255, 255);
     myMenu.SetBannerType(banner);
 No need to worry about position or size, NativeUI will take care of everything.
