@@ -55,4 +55,4 @@ You can also use the MenuPool helper class. You'll have to initialise it and add
     }
 
 ### Example Script
-You can view the example script [here.](https://github.com/Guad/NativeUI/blob/master/MenuExample.cs)
+You can view the example script [here.](https://github.com/Guad/NativeUI/blob/master/MenuExample/MenuExample.cs)
