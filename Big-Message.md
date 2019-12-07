@@ -1,18 +1,20 @@
-![big msg](https://m.fuwa.se/qy8zm7.PNG/bigmsg.PNG)
+![example big message](https://i.imgur.com/OiPnQI3.png)
 
-Starting with 1.6 you can easily display messages like these. All of the available messages are located in
+With alt:V NativeUI you can easily display messages like these. All of the available messages are located in the static class
 ````
-BigMessageThread.MessageInstance
+NativeUI.BigMessage
 ````
 
 Methods available:
 ````
-ShowMissionPassedMessage(string msg, int time = 5000)
-ShowColoredShard(string msg, string desc, HudColor textColor, HudColor bgColor, int time = 5000)
-ShowOldMessage(string msg, int time = 5000)
-ShowSimpleShard(string title, string subtitle, int time = 5000)
-ShowRankupMessage(string msg, string subtitle, int rank, int time = 5000)
-ShowWeaponPurchasedMessage(string bigMessage, string weaponName, WeaponHash weapon, int time = 5000)
-ShowMpMessageLarge(string msg, int time = 5000)
-ShowCustomShard(string funcName, params object[] paremeters)
+ShowMissionPassedMessage(msg: string, subtitle: string = "", time: number = 5000)
+ShowColoredShard(msg: string, desc: string, textColor: HudColor, bgColor: HudColor, time: number = 5000)
+ShowOldMessage(msg: string, time: number = 5000)
+ShowSimpleShard(title: string, subtitle: string = "", time: number = 5000)
+ShowRankupMessage(msg: string, subtitle: string, rank: number, time: number = 5000)
+ShowPlaneMessage(title: string, planeName: string, planeHash: number, time: number = 5000)
+ShowWeaponPurchasedMessage(bigMessage: string, weaponName: string, weaponHash: number, time: number = 5000)
+ShowMpMessageLarge(msg: string, subtitle: string = "", time: number = 5000)
+ShowCustomShard(funcName: string, time: number = 5000, ...funcArgs: any[])
+ShowComplexCustomShard(messageHandler: { (): void }, time: number = 5000)
 ````
