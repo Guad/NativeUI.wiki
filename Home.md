@@ -24,3 +24,12 @@ Please, do not distribute the .dll with your mod. This causes many old versions 
 
 ### Special Thanks
 Thanks to jedijosh920 for helping out on natives and making it look a lot more like Rockstar, thanks man.
+
+# Useful links
+Join the server to get help in coding or any game-related topics, talk to other developers, Just give it a try!
+
+[![GTA V Developers](https://i.imgur.com/Cm7v20K.png)](https://discord.gg/XV8HxWB)
+
+[GTA Forums](https://gtaforums.com/forum/370-gta-v/): Best modding forum ever since 2001!
+
+[GTA5-Mods Forums](https://forums.gta5-mods.com/): Forums of the best modding site!
