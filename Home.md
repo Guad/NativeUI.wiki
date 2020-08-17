@@ -32,4 +32,4 @@ Join the server to get help in coding or any game-related topics, talk to other 
 
 [GTA Forums](https://gtaforums.com/forum/370-gta-v/): Best modding forum ever since 2001!
 
-[GTA5-Mods Forums](https://forums.gta5-mods.com/): Forums of the best modding site!
+[GTA5-Mods Forums](https://forums.gta5-mods.com/): Forums of the best modding website!
